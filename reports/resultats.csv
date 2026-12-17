@@ -1,0 +1,56 @@
+modele,ville,MAE €,RMSE €,R2,erreur_mediane_%
+LR simple (voyageurs),TOUTES,110.129,183.986,0.151,37.704
+LR simple (voyageurs),bordeaux,82.826,114.126,-0.166,69.167
+LR simple (voyageurs),lyon,72.173,110.254,-1.537,56.958
+LR simple (voyageurs),paris,121.022,204.069,0.112,32.769
+LR simple (voyageurs),pays-basque,102.695,162.978,-0.03,46.406
+LR multiple (8 variables),TOUTES,87.178,176.51,0.219,26.908
+LR multiple (8 variables),bordeaux,45.256,83.378,0.378,26.318
+LR multiple (8 variables),lyon,38.079,64.857,0.122,23.448
+LR multiple (8 variables),paris,104.671,205.017,0.103,27.943
+LR multiple (8 variables),pays-basque,66.889,122.157,0.421,25.115
+LR multiple Ridge (toutes variables),TOUTES,75.767,137.893,0.523,23.457
+LR multiple Ridge (toutes variables),bordeaux,38.482,67.473,0.593,21.079
+LR multiple Ridge (toutes variables),lyon,33.821,57.689,0.305,20.654
+LR multiple Ridge (toutes variables),paris,91.136,159.629,0.456,24.695
+LR multiple Ridge (toutes variables),pays-basque,57.659,96.082,0.642,22.503
+LightGBM nouveau logement,TOUTES,63.182,116.538,0.66,19.142
+LightGBM nouveau logement,bordeaux,31.291,54.393,0.735,16.845
+LightGBM nouveau logement,lyon,27.553,43.303,0.609,17.082
+LightGBM nouveau logement,paris,76.051,135.588,0.608,19.76
+LightGBM nouveau logement,pays-basque,48.881,79.032,0.758,19.478
+LightGBM complet,TOUTES,53.285,98.422,0.757,16.067
+LightGBM complet,bordeaux,28.254,50.445,0.772,15.056
+LightGBM complet,lyon,24.117,38.49,0.691,14.25
+LightGBM complet,paris,63.004,113.153,0.727,16.306
+LightGBM complet,pays-basque,44.578,74.066,0.787,16.949
+LightGBM nouveau + voisins,TOUTES,63.114,116.308,0.661,19.157
+LightGBM nouveau + voisins,bordeaux,31.208,54.331,0.736,17.316
+LightGBM nouveau + voisins,lyon,27.307,43.079,0.613,16.637
+LightGBM nouveau + voisins,paris,76.041,135.304,0.609,19.89
+LightGBM nouveau + voisins,pays-basque,48.652,79.023,0.758,19.326
+LightGBM complet + voisins,TOUTES,53.452,98.593,0.756,16.183
+LightGBM complet + voisins,bordeaux,28.219,50.195,0.775,14.93
+LightGBM complet + voisins,lyon,24.12,38.601,0.689,14.676
+LightGBM complet + voisins,paris,63.406,113.558,0.725,16.438
+LightGBM complet + voisins,pays-basque,43.878,72.83,0.794,16.954
+LightGBM nouveau + texte,TOUTES,62.058,115.117,0.668,18.713
+LightGBM nouveau + texte,bordeaux,30.756,53.882,0.74,16.491
+LightGBM nouveau + texte,lyon,27.026,42.932,0.615,16.565
+LightGBM nouveau + texte,paris,74.604,133.849,0.618,19.403
+LightGBM nouveau + texte,pays-basque,48.47,78.626,0.76,19.132
+LightGBM nouveau + photo,TOUTES,61.224,114.847,0.669,18.369
+LightGBM nouveau + photo,bordeaux,30.502,53.303,0.746,16.747
+LightGBM nouveau + photo,lyon,26.986,43.03,0.614,16.619
+LightGBM nouveau + photo,paris,73.558,133.706,0.619,18.817
+LightGBM nouveau + photo,pays-basque,47.71,77.239,0.769,18.873
+LightGBM nouveau + texte + photo,TOUTES,60.914,114.018,0.674,18.215
+LightGBM nouveau + texte + photo,bordeaux,30.544,53.271,0.746,16.388
+LightGBM nouveau + texte + photo,lyon,27.124,43.294,0.609,16.069
+LightGBM nouveau + texte + photo,paris,73.093,132.64,0.625,18.707
+LightGBM nouveau + texte + photo,pays-basque,47.585,77.125,0.769,18.439
+LightGBM complet + texte + photo,TOUTES,52.01,97.239,0.763,15.489
+LightGBM complet + texte + photo,bordeaux,27.991,49.89,0.777,14.818
+LightGBM complet + texte + photo,lyon,24.083,38.615,0.689,14.449
+LightGBM complet + texte + photo,paris,61.381,111.946,0.733,15.566
+LightGBM complet + texte + photo,pays-basque,43.404,71.828,0.8,16.47
