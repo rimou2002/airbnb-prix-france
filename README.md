@@ -3,6 +3,20 @@
 Projet IA/ML : proposer **le bon prix pour un nouveau logement** sur Airbnb, le plus proche possible
 du prix affiché sur la plateforme.
 
+## 🚀 Tester l'application en 1 clic (Google Colab)
+
+[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rimou2002/airbnb-prix-france/blob/main/notebook/lancer_application.ipynb)
+
+1. Cliquer sur le bouton ci-dessus, puis **Exécution → Tout exécuter** (processeur standard, pas besoin de GPU).
+2. Ouvrir l'un des deux liens affichés : **lien 1 (Cloudflare)** dans n'importe quel navigateur, ou **lien 2 (Colab)** dans le même navigateur, connecté au même compte Google.
+
+- ⏳ Si le lien 1 affiche « Ce site est inaccessible », attendre **30 secondes à 2 minutes** puis actualiser : un nouveau lien met un peu de temps à être connu sur Internet. En attendant, utiliser le lien 2.
+- ⏳ Le premier clic sur « Estimer le prix » prend **1 à 2 minutes** (téléchargement des modèles texte et photo). Les suivants sont rapides.
+- 🧪 Annonces de test avec leur prix réel : [tests/fiche_tests.md](tests/fiche_tests.md)
+
+Notebook complet du projet (collecte → modèles, avec tous les résultats) :
+[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rimou2002/airbnb-prix-france/blob/main/notebook/airbnb_prix_france.ipynb)
+
 ## Résultats (jeu de test : annonces jamais vues pendant l'entraînement)
 
 | Modèle | Erreur moyenne (MAE) | R² | Erreur médiane |
