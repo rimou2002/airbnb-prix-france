@@ -63,7 +63,7 @@ with st.form('saisie'):
     voyageurs = c1.number_input('Voyageurs', 1, 16, 2)
     chambres = c2.number_input('Chambres', 0, 10, 1)
     lits = c3.number_input('Lits', 1, 16, 1)
-    sdb = c4.number_input('Salles de bain', 0.5, 8.0, 1.0, step=0.5)
+    sdb = c4.number_input('Salles de bain', 0, 8, 1)
     nuits_min = c5.number_input('Nuits minimum', 1, 365, 2)
     c1, c2 = st.columns(2)
     sdb_partagee = c1.checkbox('Salle de bain partagée')
@@ -134,11 +134,10 @@ if envoyer:
             fmt(v.get('dvf_prix_m2_50'), ' €/m²'),
             fmt(v.get('dist_centre_km', 0) * 1000, ' m'),
             fmt(v.get('dist_metro_tram_m'), ' m'),
-            fmt(v.get('dist_plage_m'), ' m'),
             fmt(v.get('nb_restaurant_500m')),
             fmt(v.get('niveau_vie_1km'), ' €/an'),
         ]}, index=['Prix du m² (50 ventes voisines)', 'Distance au centre', 'Métro / tram le plus proche',
-                   'Plage la plus proche', 'Restaurants à moins de 500 m', 'Niveau de vie du quartier']))
+                   'Restaurants à moins de 500 m', 'Niveau de vie du quartier']))
         if len(comp):
             st.markdown(f'**{len(comp)} annonces comparables** (même type, {voyageurs}±1 voyageurs) : '
                         f'médiane **{comp["price"].median():.0f} €**, '
